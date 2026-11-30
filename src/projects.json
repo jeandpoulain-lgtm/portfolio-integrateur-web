@@ -40,7 +40,7 @@
         "title": "Kasa — Location immobilière",
         "description": "Développement front-end d'une application de location avec React, React Router et composants modulaires.",
         "images": ["/images/kasa.webp"],
-        "tags": ["React", "React Router", "Sass", "Vite"],
+        "tags": ["React", "React Router", "Vite"],
         "github": "https://github.com/jeandpoulain-lgtm/Kasa",
         "demo": "https://kasa-pied-ten.vercel.app/"
     },
