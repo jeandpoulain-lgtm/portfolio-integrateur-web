@@ -15,7 +15,7 @@
         "images": ["/images/ohmyfood.webp"],
         "tags": ["HTML5", "Sass", "Animations CSS", "Mobile-First"],
         "github": "https://github.com/jeandpoulain-lgtm/ohmyfood",
-        "demo": "https://ohmyfood-three.vercel.app/la-palette-du-go%C3%BBt.html"
+        "demo": "https://ohmyfood-three.vercel.app/"
     },
     {
         "id": 3,
