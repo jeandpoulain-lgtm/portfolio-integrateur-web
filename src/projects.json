@@ -21,7 +21,7 @@
         "id": 3,
         "title": "Print it — Site dynamique d'une imprimerie",
         "description": "Dynamisation d'un site web statique en intégrant un carrousel interactif en JavaScript vanilla.",
-        "images": ["/images/print it.webp"],
+        "images": ["/images/printit.webp"],
         "tags": ["JavaScript", "DOM", "Carrousel", "Dynamisme"],
         "github": "https://github.com/jeandpoulain-lgtm/Print-it-JS-main",
         "demo": "https://print-sand-mu.vercel.app/"
@@ -30,7 +30,7 @@
         "id": 4,
         "title": "Sophie Bluel — Portfolio Architecte",
         "description": "Création d'une page web dynamique : gestion d'une galerie filtrable, modale d'administration et appels API.",
-        "images": ["/images/sophie bluel.webp"],
+        "images": ["/images/sophiebluel.webp"],
         "tags": ["JavaScript", "API REST", "DOM", "Modale"],
         "github": "https://github.com/jeandpoulain-lgtm/Portfolio-architecte-sophie-bluel-master",
         "demo": ""
@@ -48,7 +48,7 @@
         "id": 6,
         "title": "Argent Bank — Dashboard bancaire",
         "description": "Implémentation de la logique utilisateur d'une application bancaire avec React et gestion d'état Redux.",
-        "images": ["/images/argent bank.webp"],
+        "images": ["/images/argentbank.webp"],
         "tags": ["React", "Redux", "API REST", "Swagger"],
         "github": "https://github.com/jeandpoulain-lgtm/ArgentBank-website",
         "demo": ""
